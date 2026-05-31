@@ -1,0 +1,14 @@
+# Зависимости СУУТП MVP
+# Python 3.10+
+
+flask>=3.0.0      # Веб-сервер + REST API
+
+# Стандартная библиотека Python (ничего устанавливать не нужно):
+#   threading, queue, sqlite3, json, time, math, random,
+#   collections, dataclasses, typing, os, fnmatch
+
+# Опционально (для будущего расширения):
+# paho-mqtt>=2.0     # Настоящий MQTT-клиент (Mosquitto broker)
+# influxdb-client    # InfluxDB вместо SQLite
+# pandas             # Анализ данных
+# numpy              # Математика

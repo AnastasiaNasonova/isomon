@@ -1,0 +1,10 @@
+sensors_data/
+__pycache__/
+*.pyc
+*.pkl
+*.db
+*.xlsx
+.venv/
+.idea/
+.DS_Store
+.env
